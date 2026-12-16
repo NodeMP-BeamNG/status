@@ -1,7 +1,7 @@
 url: https://api.nodemp.com/healthz
-status: degraded
-code: 522
-responseTime: 19838
-lastUpdated: 2026-12-15T16:38:54.775Z
+status: up
+code: 200
+responseTime: 380
+lastUpdated: 2026-12-16T03:41:26.206Z
 startTime: 2026-10-15T19:30:17.138Z
 generator: Upptime <https://github.com/upptime/upptime>
