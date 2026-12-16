@@ -4,22 +4,23 @@
     "url": "https://nodemp.com/ru",
     "icon": "https://icons.duckduckgo.com/ip3/nodemp.com.ico",
     "slug": "site",
-    "status": "degraded",
-    "uptime": "99.43%",
-    "uptimeDay": "95.69%",
-    "uptimeWeek": "99.38%",
-    "uptimeMonth": "99.86%",
-    "uptimeYear": "99.43%",
-    "time": 1132,
-    "timeDay": 19767,
-    "timeWeek": 3376,
-    "timeMonth": 1288,
-    "timeYear": 1132,
+    "status": "up",
+    "uptime": "98.75%",
+    "uptimeDay": "53.91%",
+    "uptimeWeek": "93.42%",
+    "uptimeMonth": "98.48%",
+    "uptimeYear": "98.75%",
+    "time": 1123,
+    "timeDay": 10108,
+    "timeWeek": 3010,
+    "timeMonth": 1275,
+    "timeYear": 1123,
     "dailyMinutesDown": {
       "2026-10-18": 223,
       "2026-11-15": 19,
       "2026-11-14": 200,
-      "2026-12-15": 62
+      "2026-12-16": 221,
+      "2026-12-15": 442
     }
   },
   {
@@ -27,20 +28,21 @@
     "url": "https://api.nodemp.com/healthz",
     "icon": "https://icons.duckduckgo.com/ip3/api.nodemp.com.ico",
     "slug": "api",
-    "status": "degraded",
-    "uptime": "99.39%",
-    "uptimeDay": "95.77%",
-    "uptimeWeek": "99.40%",
-    "uptimeMonth": "99.86%",
-    "uptimeYear": "99.39%",
-    "time": 876,
-    "timeDay": 19838,
-    "timeWeek": 3307,
-    "timeMonth": 1171,
-    "timeYear": 876,
+    "status": "up",
+    "uptime": "98.71%",
+    "uptimeDay": "53.99%",
+    "uptimeWeek": "93.43%",
+    "uptimeMonth": "98.49%",
+    "uptimeYear": "98.71%",
+    "time": 869,
+    "timeDay": 10109,
+    "timeWeek": 2941,
+    "timeMonth": 1160,
+    "timeYear": 869,
     "dailyMinutesDown": {
       "2026-11-05": 474,
-      "2026-12-15": 61
+      "2026-12-16": 221,
+      "2026-12-15": 441
     }
   },
   {
@@ -57,7 +59,7 @@
     "time": 256,
     "timeDay": 421,
     "timeWeek": 289,
-    "timeMonth": 254,
+    "timeMonth": 253,
     "timeYear": 256,
     "dailyMinutesDown": {}
   }
